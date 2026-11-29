@@ -2,28 +2,28 @@
  "sources": {
   "warning": {
    "ok": true,
-   "at": "2026-11-29T10:15:09.992Z",
-   "lastOk": "2026-11-29T10:15:09.992Z"
+   "at": "2026-11-29T18:45:30.699Z",
+   "lastOk": "2026-11-29T18:45:30.699Z"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T10:15:10.969Z",
-   "lastOk": "2026-11-29T10:15:10.969Z"
+   "at": "2026-11-29T18:45:31.311Z",
+   "lastOk": "2026-11-29T18:45:31.311Z"
   },
   "wpps": {
    "ok": true,
-   "at": "2026-11-29T10:15:11.902Z",
-   "lastOk": "2026-11-29T10:15:11.902Z"
+   "at": "2026-11-29T18:45:32.059Z",
+   "lastOk": "2026-11-29T18:45:32.059Z"
   },
   "dgpa": {
    "ok": true,
-   "at": "2026-11-29T10:15:13.271Z",
-   "lastOk": "2026-11-29T10:15:13.271Z"
+   "at": "2026-11-29T18:45:33.131Z",
+   "lastOk": "2026-11-29T18:45:33.131Z"
   },
   "rain": {
    "ok": true,
-   "at": "2026-11-29T10:15:15.360Z",
-   "lastOk": "2026-11-29T10:15:15.360Z"
+   "at": "2026-11-29T18:45:34.341Z",
+   "lastOk": "2026-11-29T18:45:34.341Z"
   }
  },
  "warning": {
@@ -880,50 +880,57 @@
   ]
  },
  "closures": {
-  "updated": "2026-11-29T10:08:00.000Z",
+  "updated": "2026-11-29T18:44:00.000Z",
   "counties": []
  },
  "rainObs": {
-  "time": "2026-11-29T09:10:00.000Z",
-  "stationCount": 1341,
+  "time": "2026-11-29T18:30:00.000Z",
+  "stationCount": 1338,
   "counties": [
+   {
+    "county": "屏東縣",
+    "max24": 1,
+    "station": "春日鄉 士文",
+    "max1": 0,
+    "wet": 3
+   },
+   {
+    "county": "台南市",
+    "max24": 1,
+    "station": "南化區 大竹坑",
+    "max1": 0,
+    "wet": 1
+   },
    {
     "county": "台東縣",
     "max24": 1,
     "station": "金峰鄉 金針山",
     "max1": 0,
-    "wet": 5
-   },
-   {
-    "county": "花蓮縣",
-    "max24": 1,
-    "station": "萬榮鄉 王武塔山",
-    "max1": 0,
-    "wet": 12
-   },
-   {
-    "county": "屏東縣",
-    "max24": 1,
-    "station": "獅子鄉 壽卡",
-    "max1": 0,
-    "wet": 5
+    "wet": 3
    },
    {
     "county": "新北市",
     "max24": 0.5,
     "station": "泰山區 國一N039K",
     "max1": 0,
-    "wet": 1
+    "wet": 2
    },
    {
-    "county": "高雄市",
+    "county": "花蓮縣",
+    "max24": 0.5,
+    "station": "萬榮鄉 紅葉",
+    "max1": 0,
+    "wet": 2
+   },
+   {
+    "county": "桃園市",
     "max24": 0,
     "station": null,
     "max1": 0,
     "wet": 0
    },
    {
-    "county": "彰化縣",
+    "county": "高雄市",
     "max24": 0,
     "station": null,
     "max1": 0,
@@ -937,49 +944,7 @@
     "wet": 0
    },
    {
-    "county": "台北市",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
-    "county": "苗栗縣",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
-    "county": "台南市",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
     "county": "南投縣",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
-    "county": "桃園市",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
-    "county": "台中市",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
-    "county": "新竹縣",
     "max24": 0,
     "station": null,
     "max1": 0,
@@ -993,7 +958,42 @@
     "wet": 0
    },
    {
+    "county": "苗栗縣",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
+    "county": "台中市",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
     "county": "宜蘭縣",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
+    "county": "彰化縣",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
+    "county": "基隆市",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
+    "county": "新竹縣",
     "max24": 0,
     "station": null,
     "max1": 0,
@@ -1007,7 +1007,14 @@
     "wet": 0
    },
    {
-    "county": "基隆市",
+    "county": "台北市",
+    "max24": 0,
+    "station": null,
+    "max1": 0,
+    "wet": 0
+   },
+   {
+    "county": "澎湖縣",
     "max24": 0,
     "station": null,
     "max1": 0,
@@ -1028,13 +1035,6 @@
     "wet": 0
    },
    {
-    "county": "澎湖縣",
-    "max24": 0,
-    "station": null,
-    "max1": 0,
-    "wet": 0
-   },
-   {
     "county": "連江縣",
     "max24": 0,
     "station": null,
@@ -1045,41 +1045,6 @@
   "top1h": [],
   "top24h": [
    {
-    "county": "台東縣",
-    "town": "金峰鄉",
-    "name": "金針山",
-    "h1": 0,
-    "h24": 1
-   },
-   {
-    "county": "花蓮縣",
-    "town": "萬榮鄉",
-    "name": "王武塔山",
-    "h1": 0,
-    "h24": 1
-   },
-   {
-    "county": "屏東縣",
-    "town": "獅子鄉",
-    "name": "壽卡",
-    "h1": 0,
-    "h24": 1
-   },
-   {
-    "county": "台東縣",
-    "town": "關山鎮",
-    "name": "電光",
-    "h1": 0,
-    "h24": 1
-   },
-   {
-    "county": "台東縣",
-    "town": "海端鄉",
-    "name": "摩天",
-    "h1": 0,
-    "h24": 1
-   },
-   {
     "county": "屏東縣",
     "town": "春日鄉",
     "name": "士文",
@@ -1087,23 +1052,37 @@
     "h24": 1
    },
    {
-    "county": "花蓮縣",
-    "town": "秀林鄉",
-    "name": "磐石",
+    "county": "台南市",
+    "town": "南化區",
+    "name": "大竹坑",
+    "h1": 0,
+    "h24": 1
+   },
+   {
+    "county": "台東縣",
+    "town": "金峰鄉",
+    "name": "金針山",
+    "h1": 0,
+    "h24": 1
+   },
+   {
+    "county": "新北市",
+    "town": "泰山區",
+    "name": "國一N039K",
     "h1": 0,
     "h24": 0.5
    },
    {
     "county": "花蓮縣",
-    "town": "卓溪鄉",
-    "name": "中平林道",
+    "town": "萬榮鄉",
+    "name": "紅葉",
     "h1": 0,
     "h24": 0.5
    },
    {
-    "county": "花蓮縣",
-    "town": "光復鄉",
-    "name": "大農",
+    "county": "台東縣",
+    "town": "金峰鄉",
+    "name": "金峰嘉蘭",
     "h1": 0,
     "h24": 0.5
    },
@@ -1111,6 +1090,27 @@
     "county": "屏東縣",
     "town": "春日鄉",
     "name": "大漢山",
+    "h1": 0,
+    "h24": 0.5
+   },
+   {
+    "county": "屏東縣",
+    "town": "牡丹鄉",
+    "name": "四林格山",
+    "h1": 0,
+    "h24": 0.5
+   },
+   {
+    "county": "新北市",
+    "town": "新店區",
+    "name": "四十份",
+    "h1": 0,
+    "h24": 0.5
+   },
+   {
+    "county": "花蓮縣",
+    "town": "壽豐鄉",
+    "name": "水璉",
     "h1": 0,
     "h24": 0.5
    }
@@ -1325,6 +1325,6 @@
    "r10": null
   }
  ],
- "updatedAt": "2026-11-29T10:15:15.360Z",
- "version": 153
+ "updatedAt": "2026-11-29T18:45:34.341Z",
+ "version": 154
 }
